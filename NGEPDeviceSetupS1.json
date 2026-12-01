@@ -1,8 +1,8 @@
 {
   "fileInfo": {
-    "name": "NGEPDeviceSetupS5",
+    "name": "NGEPDeviceSetupS6",
     "fileType": "NGEP Edge Device Setup file",
-    "fileVersion": 5,
+    "fileVersion": 6,
     "description": "NextGen Edge 0.7.0 -- Device Setup",
     "schemaVersion": "v0.9",
     "createdBy": "release 0.7.0",
@@ -80,7 +80,7 @@
           "protocol": {
               "name": "Modbus TCP",
               "nodeAddress": 2,
-              "Port": 502,
+              "Port": 5020,
               "timeout": 10,
               "ipAddress": "192.168.4.50"
           }
