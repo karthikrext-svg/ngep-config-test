@@ -2,7 +2,7 @@
   "fileInfo": {
     "name": "NGEPDeviceSetupS6",
     "fileType": "NGEP Edge Device Setup file",
-    "fileVersion": 6,
+    "fileVersion": 7,
     "description": "NextGen Edge 0.7.0 -- Device Setup",
     "schemaVersion": "v0.9",
     "createdBy": "release 0.7.0",
@@ -53,21 +53,6 @@
   "assetCommSetup": {
     "setup": {
       "mainAssetList": [
-        {
-          "name": "Compressor 001",
-          "serial": "TEST_NGEP_COMP_001",
-          "application": {
-            "appType": "compressor",
-            "devMapId": 18572,
-            "devMapFile": "AirSmartG2_TagList.json",
-            "devScanTableFile": "AirSmartG2_TagList.json"
-          },
-          "protocol": {
-            "name": "Modbus RTU",
-            "nodeAddress": 1,
-            "timeout": 5
-          }
-        },
 		{
           "name": "Compressor 002",
           "serial": "TEST_NGEP_COMP_002",
