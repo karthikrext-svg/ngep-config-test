@@ -73,7 +73,7 @@
       ]
     },
     "comms": {
-      "commsPort": "RS485",
+      "commsPort": "RS232",
       "modbus": {
         "nodeAddress": 1,
         "rs485/232": {
