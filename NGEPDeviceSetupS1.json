@@ -2,7 +2,7 @@
   "fileInfo": {
     "name": "NGEPDeviceSetupS6",
     "fileType": "NGEP Edge Device Setup file",
-    "fileVersion": 7,
+    "fileVersion": 8,
     "description": "NextGen Edge 0.7.0 -- Device Setup",
     "schemaVersion": "v0.9",
     "createdBy": "release 0.7.0",
